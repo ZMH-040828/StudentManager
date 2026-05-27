@@ -1,0 +1,48 @@
+# Qt 生成的临时文件
+*.pro.user
+*.pro.user.*
+*.user
+*.user.*
+Makefile
+*.o
+*.obj
+*.exe
+*.dll
+*.so
+*.dylib
+
+# 编译生成的目录
+build/
+build-*/
+Debug/
+Release/
+debug/
+release/
+*_build/
+*_build_*/
+
+# Qt Creator 生成的文件
+*.swp
+*.swo
+*~
+*.autosave
+
+# 数据库文件（如果包含敏感数据）
+*.db
+*.sqlite
+*.sqlite3
+
+# 资源编译文件
+*.qmlc
+*.jsc
+
+# 依赖目录
+.vscode/
+.idea/
+
+# Windows
+Thumbs.db
+desktop.ini
+
+# Mac
+.DS_Store

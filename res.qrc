@@ -1,0 +1,11 @@
+<RCC>
+    <qresource prefix="/">
+        <file>image/01.gif</file>
+        <file>image/780.jpg</file>
+        <file>image/feng.jpg</file>
+        <file>image/king.jpg</file>
+        <file>image/sheep.jpg</file>
+        <file>image/xing.jpg</file>
+        <file>build/Desktop_Qt_6_11_0_MinGW_64_bit-Debug/debug/stuqss.css.txt</file>
+    </qresource>
+</RCC>
